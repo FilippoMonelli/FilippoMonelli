@@ -37,10 +37,7 @@ Laurea in Ingegneria dell'Informazione (Unimore), iscritto alla magistrale in In
 
 ## 📊 Statistiche
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=filippomonelli&show_icons=true&hide_border=true" alt="Statistiche GitHub di Filippo" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=filippomonelli&layout=compact&hide_border=true" alt="Linguaggi più usati" />
-</p>
+<img src="/github-metrics.svg" alt="Statistiche GitHub" width="100%" />
 
 ## 📫 Dove trovarmi
 

@@ -37,10 +37,7 @@ BSc in Information Engineering (University of Modena and Reggio Emilia), current
 
 ## 📊 Stats
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=filippomonelli&show_icons=true&hide_border=true" alt="Filippo's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=filippomonelli&layout=compact&hide_border=true" alt="Most used languages" />
-</p>
+<img src="/github-metrics.svg" alt="GitHub metrics" width="100%" />
 
 ## 📫 Where to find me
 
